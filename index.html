@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>وقّف | إعلانات 3D للمحلات</title>
+<meta name="description" content="إعلان فيديو 3D باسم محلك وصور منتجاتك بـ99 ريال. تشوفه قبل ما تدفع.">
+<link rel="canonical" href="https://waleeddrik2180-max.github.io/waqqif/">
+<meta property="og:url" content="https://waleeddrik2180-max.github.io/waqqif/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="وقّف | إعلان 3D لمحلك بـ99 ريال">
+<meta property="og:description" content="اكتب اسم محلك وشوفه في إعلانك. تشوفه كامل قبل ما تدفع.">
+<meta property="og:image" content="https://waleeddrik2180-max.github.io/waqqif/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d1f27">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/Lalezar-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/alex-ar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="missing" hidden>هذا التنبيه لك أنت: رقم الواتساب ناقص. اكتبه في ملف config.js قبل النشر.</p>
+
+<header class="front">
+  <div class="board lit" id="board">
+    <i class="lamp"></i><i class="lamp"></i>
+    <label for="shop">اكتب اسم محلك هنا وشوفه في إعلانك</label>
+    <input id="shop" class="letters" placeholder="اسم محلك" maxlength="40" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done">
+    <a class="wa" id="signWa" data-form data-ask="أبي إعلان 3D بـ99 ريال." hidden>كمّل الطلب على واتساب</a>
+  </div>
+  <div class="awning"></div>
+  <div class="wall">
+    <div class="pitch">
+      <h1>إعلان 3D لمحلك بـ99 ريال</h1>
+      <p>فيديو طولي 21 ثانية من قالب جاهز، باسم محلك و3 من منتجاتك.</p>
+      <p><b>تشوفه كامل قبل ما تدفع،</b> ولك تعديل واحد.</p>
+      <a class="wa" id="heroWa" data-form data-ask="أبي إعلان 3D بـ99 ريال.">كلمني واتساب</a>
+    </div>
+    <div class="show" id="show">
+      <div class="window" data-media="main" data-title="إعلان الخدمة" data-auto></div>
+      <div class="mine" id="mine" hidden>
+        <p>اطلب الحين<b id="mineLine">من <bdi id="mineName"></bdi></b></p>
+        <div class="phone"><i id="mineBar" dir="auto"></i><i>أبي أطلب من عندكم</i></div>
+        <small>معاينة تقريبية لآخر لقطة في إعلانك</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<button type="button" class="ticker" id="ticker" aria-label="وقّف الشريط المتحرك أو شغّله"><span></span></button>
+
+<main>
+  <section class="street">
+    <div class="sky">
+      <h2>تمشّ وشوف الواجهات</h2>
+      <p>اضغط على أي واجهة ويشتغل إعلانها بالصوت. المحلات أمثلة من تصميمي، مو زباين.</p>
+    </div>
+    <div class="shops" id="shops"></div>
+  </section>
+
+  <section class="road">
+    <h2>كيف يوصلك إعلانك</h2>
+    <ol>
+      <li><b>ترسل لي</b> اسم محلك و3 صور لمنتجاتك على الواتساب.</li>
+      <li><b>تشوف الإعلان كامل</b> وعليه علامة مائية، ولك تعديل واحد على الكلام أو الصور.</li>
+      <li><b>عجبك؟</b> تحوّل 99 ريال وتستلمه بدون علامة. ما عجبك؟ ما عليك شيء.</li>
+    </ol>
+    <p id="delivery"></p>
+    <div class="faq">
+      <h2>قبل ما تطلب</h2>
+      <details><summary>وش أرسل لك؟</summary><p>اسم المحل، و3 صور واضحة مع اسم كل منتج، وكيف الزبون يطلب منك.</p></details>
+      <details><summary>وش يشمل التعديل؟</summary><p>تعديل واحد على الكلام أو الصور، وتطلبه لما تشوف النسخة اللي عليها العلامة وقبل ما تدفع.</p></details>
+      <details><summary>كيف أدفع؟</summary><p>تحويل بنكي 99 ريال بعد ما تعتمد الإعلان. إذا وصل المبلغ أرسل لك النسخة النهائية بدون علامة.</p></details>
+      <details><summary>فيه موسيقى؟</summary><p>لا، مؤثرات صوتية بس.</p></details>
+    </div>
+    <div class="custom">
+      <h2>تبي فكرة ما سواها أحد؟</h2>
+      <p>أصمم لك إعلان من الصفر على فكرتك بـ250 ريال.</p>
+      <a class="wa" data-ask="أبي إعلان بفكرة خاصة لمحلي (250 ريال).">قل لي فكرتك</a>
+    </div>
+    <footer><b>وقّف</b> إعلانات 3D للمحلات</footer>
+  </section>
+</main>
+
+<a class="wa" id="stick" data-form data-ask="أبي إعلان 3D بـ99 ريال." hidden>كلمني واتساب</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
